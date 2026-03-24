@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#f0f0f0"/>
+  <text x="200" y="90" text-anchor="middle" font-size="60" fill="#cccccc">🚗</text>
+  <text x="200" y="140" text-anchor="middle" font-size="16" fill="#aaaaaa">No Image Available</text>
+</svg>
